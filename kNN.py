@@ -29,7 +29,7 @@ def knn(donnees, nouveau_point, k):
     return Counter(classes_voisins).most_common(1)[0][0]
 
 
-# Données déjà classées
+
 donnees = [
     ([1, 2], "A"),
     ([2, 3], "A"),
@@ -60,7 +60,7 @@ while True:
 
         print("Classe prédite :", classe)
 
-        # On garde le point et sa classe pour les prédictions suivantes
+       
         donnees.append((nouveau_point, classe))
 
     except ValueError as erreur:
